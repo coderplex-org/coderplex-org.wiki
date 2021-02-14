@@ -1,11 +1,16 @@
 Welcome to the new Coderplex.org project features plan! Here we will maintain the user stories for our website.
 
-## Landing page (root - coderplex.org) : 
+## Logged-out Landing page (root - coderplex.org) : 
 - [ ]  Coderplex logo and navbar (Learn, Events, Space, Members, Projects, Jobs, Notifications, Login). No borders, all floating 
 - [ ]  Short description of Coderplex Foundation, our goals and principles, our mission statement
 - [ ]  Members List (show grid of all members, users on the website)
 - [ ]  Our social media (Facebook group, YouTube channel, Chatroom, Medium publication)
 - [ ]  Join Community (GitHub/LinkedIn)
+
+## Logged-in Landing Page (root - coderplex.org) : 
+- [ ] See feed updates / posts / questions from members they follow.
+- [ ] Can filter feed using tags, type (update/questions/posts/ etc)
+- [ ] Can publish their updates directly from the main page. The goal is pre-selected, because as of now there will only be one goal. Later on, user can create new goals, and will have to select the goal under which they are publishing content.  
 
 ## Events (events.coderplex.org) : 
 - [ ]  View of all our upcoming and past events (meetups, coding competitions, hackathons etc)
