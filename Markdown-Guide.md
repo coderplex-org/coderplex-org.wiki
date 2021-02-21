@@ -3,6 +3,8 @@ Markdown is a way to style text on the web. You control the display of the docum
 
 # Syntax guide
 
+> Note : you can use basic HTML inside markdown. Tags for text formatting, like <u> and <bold> will work
+
 Here’s an overview of Markdown syntax that you can use on coderplex.org posts, updates etc.
 
 ### Headers
