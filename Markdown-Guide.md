@@ -123,14 +123,14 @@ Alternatively,
 ```
 If you want to embed images, this is how you do it:
 
-![Image of Coderplex Org Logo](https://coderplex.org/static/favicons/android-chrome-512x512.png)
+![Image of Coderplex Org Logo](https://user-images.githubusercontent.com/6577624/108664156-29630a00-74f8-11eb-8fc2-a3afc1e4ba1d.png)
 ```
 
 **Output** : 
 
 If you want to embed images, this is how you do it:
 
-![Image of Coderplex Org Logo](https://coderplex.org/static/favicons/android-chrome-512x512.png)
+![Image of Coderplex Org Logo](https://user-images.githubusercontent.com/6577624/108664156-29630a00-74f8-11eb-8fc2-a3afc1e4ba1d.png)
 
 ## Headers & Quotes 
 **Input :**
