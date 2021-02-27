@@ -69,6 +69,26 @@ I think you should use an
 `<addr>` element here instead.
 ```
 
+### Embeds
+
+We also support some popular embeds out of the box. You can embed these in the following way.
+
+```
+<CodePen codePenId="PNaGbb" />
+
+<Gist gistLink="PaulieScanlon/ca0cc9239176066492cb2aba435edbf7" />
+
+<Tweet tweetLink="pbteja1998/status/1363815059563061251" />
+
+<YouTube youTubeId="WUgvvPRH7Oc" />
+
+<CodeSandbox codeSandboxId="react-new" />
+
+<Repl replLink="@BhanuTejaTeja2/Buttons" />
+
+<Glitch glitchId="thingproxy" />
+```
+
 # Examples 
 ## Markdown Text
 **Input** : `It's very easy to make some words **bold** and other words *italic* with Markdown. You can even [link to Google!](http://google.com)`
