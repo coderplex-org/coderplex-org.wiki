@@ -73,20 +73,21 @@ I think you should use an
 
 We also support some popular embeds out of the box. You can embed these in the following way.
 
-```
-<CodePen codePenId="PNaGbb" />
+```jsx
+<CodePen id="PNaGbb" />
 
-<Gist gistLink="PaulieScanlon/ca0cc9239176066492cb2aba435edbf7" />
+<Gist id="PaulieScanlon/ca0cc9239176066492cb2aba435edbf7" />
 
-<Tweet tweetLink="pbteja1998/status/1363815059563061251" />
+<Tweet id="pbteja1998/status/1363815059563061251" />
 
-<YouTube youTubeId="WUgvvPRH7Oc" />
+<YouTube id="WUgvvPRH7Oc" />
 
-<CodeSandbox codeSandboxId="react-new" />
+<CodeSandbox id="react-new" />
 
-<Repl replLink="@BhanuTejaTeja2/Buttons" />
+<Repl id="@BhanuTejaTeja2/Buttons" />
 
-<Glitch glitchId="thingproxy" />
+<Glitch id="thingproxy" />
+
 ```
 
 # Examples 
